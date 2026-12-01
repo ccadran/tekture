@@ -5,5 +5,10 @@ export default defineNuxtConfig({
   experimental: {
     viewTransition: true,
   },
+  app: {
+    head: {
+      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon-tekture.svg' }],
+    },
+  },
   modules: ['@pinia/nuxt'],
 })
